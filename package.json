@@ -1,0 +1,29 @@
+{
+  "name": "vybase",
+  "version": "0.1.0",
+  "description": "Vybase command line: sign in, create projects, get keys, write .env files, manage users and auth settings.",
+  "type": "module",
+  "bin": {
+    "vybase": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vybase/cli.git"
+  },
+  "homepage": "https://github.com/vybase/cli"
+}
