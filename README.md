@@ -1,6 +1,13 @@
-<p align="center"><img src="https://raw.githubusercontent.com/vybase/cli/main/.github/banner.png" alt="Vybase" width="100%"></p>
+<p align="center">
+  <a href="https://vybase.in/"><img src="https://raw.githubusercontent.com/vybase/.github/main/vybase-icon.png" width="80" height="80" alt="Vybase"></a>
+</p>
+<p align="center">
+  <a href="https://vybase.in/">Website</a> · <a href="https://docs.vybase.in/">Documentation</a> · <a href="https://console.vybase.in/">Console</a> · <a href="https://status.vybase.in/">Status</a>
+</p>
 
-# vybase (CLI)
+# Vybase CLI
+
+Create projects, configure local environment variables and deploy a site from the terminal.
 
 ```bash
 npx vybase login            # paste a token from dashboard → Access tokens
@@ -13,12 +20,7 @@ npx vybase logs <project-id> --event sign_in_failed
 ```
 
 Add `--json` to any command for machine-readable output (handy for AI agents and scripts).
-The token is stored in `~/.config/zyvraon/config.json` with `600` permissions, or read from
+The token is stored in `~/.config/vybase/config.json` with `600` permissions, or read from
 `VYBASE_ACCESS_TOKEN`. `VYBASE_API_URL` points the CLI at another server.
 
----
-
-**Vybase** is the backend for apps built with AI: auth, hosting, database and email in one platform.
-Console: https://console.zyvraone.site · Docs for AI tools: https://auth.zyvraone.site/llms.txt · Built in India by [Zyvraon](https://api.zyvraone.site).
-
-License: MIT
+[Documentation](https://docs.vybase.in/) · [AI reference](https://vybase.in/llms.txt) · [MIT license](LICENSE)

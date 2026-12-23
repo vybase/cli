@@ -1,7 +1,7 @@
 {
   "name": "vybase",
   "version": "0.1.0",
-  "description": "Vybase command line: sign in, create projects, get keys, write .env files, manage users and auth settings.",
+  "description": "Create projects, configure local environment variables and deploy a site from the terminal.",
   "type": "module",
   "bin": {
     "vybase": "dist/index.js"
@@ -25,5 +25,5 @@
     "type": "git",
     "url": "git+https://github.com/vybase/cli.git"
   },
-  "homepage": "https://github.com/vybase/cli"
+  "homepage": "https://docs.vybase.in/hosting/"
 }

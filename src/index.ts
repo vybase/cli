@@ -9,7 +9,7 @@ import { execFileSync } from "node:child_process";
 import { createManagementClient, envLines, VybaseApiError, type ManagementClient } from "./management/index.js";
 import { collectSiteFiles, findOutputDir } from "./management/node.js";
 
-const DEFAULT_API = "https://auth.zyvraone.site";
+const DEFAULT_API = "https://api.vybase.in";
 const CONFIG_DIR = process.env.VYBASE_CONFIG_DIR ?? path.join(process.env.XDG_CONFIG_HOME ?? path.join(homedir(), ".config"), "vybase");
 const CONFIG_FILE = path.join(CONFIG_DIR, "config.json");
 
