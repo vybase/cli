@@ -1,22 +1,38 @@
 {
   "name": "vybase",
   "version": "0.1.0",
-  "description": "Create projects, configure local environment variables and deploy a site from the terminal.",
+  "description": "Vybase command line: deploy sites, manage projects, functions and backend config (vybase.config.json), and connect Claude/Cursor with `npx vybase mcp`.",
+  "keywords": [
+    "vybase",
+    "cli",
+    "deploy",
+    "hosting",
+    "mcp",
+    "functions",
+    "backend"
+  ],
   "type": "module",
   "bin": {
     "vybase": "dist/index.js"
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
-    "typecheck": "tsc -p tsconfig.json --noEmit"
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node dist/index.js --help && node dist/index.js --version"
   },
   "engines": {
     "node": ">=18"
   },
   "license": "MIT",
+  "author": "Zyvraon",
+  "dependencies": {
+    "esbuild": "0.28.2"
+  },
   "devDependencies": {
     "@types/node": "^26.6.6",
     "typescript": "^7.0.2"
@@ -25,5 +41,8 @@
     "type": "git",
     "url": "git+https://github.com/vybase/cli.git"
   },
-  "homepage": "https://docs.vybase.in/hosting/"
+  "homepage": "https://docs.vybase.in/hosting/",
+  "bugs": {
+    "url": "https://github.com/vybase/cli/issues"
+  }
 }
