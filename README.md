@@ -10,6 +10,7 @@
 Create projects, configure local environment variables and deploy a site from the terminal.
 
 ```bash
+npm install -D https://docs.vybase.in/downloads/vybase-cli.tgz
 npx vybase login            # paste a token from dashboard → Access tokens
 npx vybase init             # pick or create a project, write its keys to .env / .env.local
 npx vybase projects list
@@ -23,4 +24,4 @@ Add `--json` to any command for machine-readable output (handy for AI agents and
 The token is stored in `~/.config/vybase/config.json` with `600` permissions, or read from
 `VYBASE_ACCESS_TOKEN`. `VYBASE_API_URL` points the CLI at another server.
 
-[Documentation](https://docs.vybase.in/) · [AI reference](https://vybase.in/llms.txt) · [MIT license](LICENSE)
+[Download checksums](https://docs.vybase.in/downloads/SHA256SUMS) · [Documentation](https://docs.vybase.in/) · [AI reference](https://vybase.in/llms.txt) · [MIT license](LICENSE)
